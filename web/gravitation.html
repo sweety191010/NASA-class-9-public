@@ -1,0 +1,503 @@
+
+    <!doctype html>
+    <html lang="en">
+    <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Gravitation – Questions</title>
+      <meta name="description" content="Extracted questions from Gravitation PDF" />
+      <style>
+    :root {
+      --bg: #0b1020;
+      --card: #111834;
+      --muted: #a9b4d0;
+      --text: #eaf0ff;
+      --accent: #7aa2f7;
+      --accent-2: #9ece6a;
+      --border: #22305a;
+      --shadow: rgba(0,0,0,0.35);
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% -10%, #1a2454 0%, transparent 60%),
+                  radial-gradient(1000px 700px at 90% 10%, #1b3b6f 0%, transparent 55%),
+                  var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px 60px; }
+    header { position: sticky; top: 0; backdrop-filter: blur(8px); background: rgba(11,16,32,0.6); border-bottom: 1px solid var(--border); z-index: 10; }
+    .header-inner { max-width: 1100px; margin: 0 auto; padding: 16px 20px; display: flex; gap: 16px; align-items: center; }
+    h1 { font-size: 24px; margin: 0; letter-spacing: 0.2px; }
+    .badge { display: inline-block; background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #0a1020; font-weight: 700; padding: 6px 10px; border-radius: 10px; font-size: 12px; }
+    .tools { margin-left: auto; display: flex; gap: 8px; }
+    .btn { background: #0d1430; border: 1px solid var(--border); color: var(--text); padding: 8px 12px; border-radius: 10px; cursor: pointer; transition: 0.2s ease; }
+    .btn:hover { border-color: var(--accent); box-shadow: 0 6px 18px var(--shadow), inset 0 0 0 1px rgba(122,162,247,0.15); }
+
+    .search { margin: 24px 0 8px; position: sticky; top: 62px; z-index: 9; }
+    .search input { width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--border); background: rgba(13,20,48,0.85); color: var(--text); outline: none; box-shadow: 0 8px 24px var(--shadow); }
+    .search input::placeholder { color: var(--muted); }
+
+    .count { color: var(--muted); margin: 6px 2px 16px; font-size: 14px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border: 1px solid var(--border); border-radius: 14px; padding: 16px; box-shadow: 0 10px 28px var(--shadow); position: relative; }
+    .card:hover { border-color: rgba(122,162,247,0.5); box-shadow: 0 16px 36px rgba(0,0,0,0.45); }
+    .q-index { position: absolute; top: 10px; right: 12px; font-size: 12px; color: var(--muted); }
+    .q-text { white-space: pre-wrap; line-height: 1.45; font-size: 15px; }
+    .card-actions { margin-top: 12px; display: flex; gap: 8px; }
+
+    .footer { text-align: center; color: var(--muted); margin-top: 36px; font-size: 13px; }
+    </style>
+    </head>
+    <body>
+      <header>
+        <div class="header-inner">
+          <span class="badge">PDF → Web</span>
+          <h1>Gravitation – Questions</h1>
+          <div class="tools">
+            <button class="btn" onclick="exportJSON()">Download JSON</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="container">
+        <div class="search">
+          <input id="search" type="search" placeholder="Search questions..." oninput="filterQuestions()" />
+        </div>
+        <div id="count" class="count">49 questions</div>
+        <section id="grid" class="grid">
+          
+            <article class="card" data-text="aarambh chapterwise problems aarambh chapterwise problems aarambh chapterwise problems prashant kirad acp class-9th gravitation multiple choice questions (1 mark) 1. the motion of the moon around the earth is due to: (a) centripetal force (b) electrostatic force (c) magnetic force (d) centrifugal force 2. a body has a mass of 2 kg. when will the mass of the body change?">
+              <div class="q-index">#1</div>
+              <div class="q-text">AARAMBH CHAPTERWISE PROBLEMS AARAMBH CHAPTERWISE PROBLEMS AARAMBH CHAPTERWISE PROBLEMS PRASHANT KIRAD ACP Class-9th GRAVITATION MULTIPLE CHOICE QUESTIONS (1 Mark) 1. The motion of the moon around the earth is due to: (a) Centripetal Force (b) Electrostatic Force (c) Magnetic Force (d) Centrifugal Force 2. A body has a mass of 2 kg. When will the mass of the body change?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('AARAMBH CHAPTERWISE PROBLEMS AARAMBH CHAPTERWISE PROBLEMS AARAMBH CHAPTERWISE PROBLEMS PRASHANT KIRAD ACP Class-9th GRAVITATION MULTIPLE CHOICE QUESTIONS (1 Mark) 1. The motion of the moon around the earth is due to: (a) Centripetal Force (b) Electrostatic Force (c) Magnetic Force (d) Centrifugal Force 2. A body has a mass of 2 kg. When will the mass of the body change?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(a) when the body is taken to the moon. (b) when the body is dropped from a height. (c) when the body is being pulled along a smooth surface. (d) the mass of the body will not change unless it is cut or broken. 3. a girl stands on a box having dimensions 60 cm × 40 cm × 20 cm in different orientations. in which case will the pressure exerted on the ground be maximum?">
+              <div class="q-index">#2</div>
+              <div class="q-text">(a) When the body is taken to the moon. (b) When the body is dropped from a height. (c) When the body is being pulled along a smooth surface. (d) The mass of the body will not change unless it is cut or broken. 3. A girl stands on a box having dimensions 60 cm × 40 cm × 20 cm in different orientations. In which case will the pressure exerted on the ground be maximum?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(a) When the body is taken to the moon. (b) When the body is dropped from a height. (c) When the body is being pulled along a smooth surface. (d) The mass of the body will not change unless it is cut or broken. 3. A girl stands on a box having dimensions 60 cm × 40 cm × 20 cm in different orientations. In which case will the pressure exerted on the ground be maximum?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(a) maximum when length and breadth form the base (b) maximum when breadth and width form the base (c) maximum when width and length form the base (d) the same in all the above three cases 4. an object is placed in three liquids of different densities. it floats with 1/4, 1/2, and 3/4 of its volume submerged in liquids with densities d₁, d₂, and d₃ respectively. which is correct?">
+              <div class="q-index">#3</div>
+              <div class="q-text">(a) maximum when length and breadth form the base (b) maximum when breadth and width form the base (c) maximum when width and length form the base (d) the same in all the above three cases 4. An object is placed in three liquids of different densities. It floats with 1/4, 1/2, and 3/4 of its volume submerged in liquids with densities d₁, d₂, and d₃ respectively. Which is correct?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(a) maximum when length and breadth form the base (b) maximum when breadth and width form the base (c) maximum when width and length form the base (d) the same in all the above three cases 4. An object is placed in three liquids of different densities. It floats with 1/4, 1/2, and 3/4 of its volume submerged in liquids with densities d₁, d₂, and d₃ respectively. Which is correct?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="what is the direction of action of the buoyant force on an item immersed in liquid?">
+              <div class="q-index">#4</div>
+              <div class="q-text">What is the direction of action of the buoyant force on an item immersed in liquid?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('What is the direction of action of the buoyant force on an item immersed in liquid?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="a ball falls from 20 m height. calculate its velocity before hitting ground. 24. why do astronauts feel weightless in space?">
+              <div class="q-index">#5</div>
+              <div class="q-text">A ball falls from 20 m height. Calculate its velocity before hitting ground. 24. Why do astronauts feel weightless in space?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('A ball falls from 20 m height. Calculate its velocity before hitting ground. 24. Why do astronauts feel weightless in space?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="which phase will exert more pressure on ground, when a man is standing or 26. why is the weight of an object on the moon 1/6th its weight on earth?">
+              <div class="q-index">#6</div>
+              <div class="q-text">Which phase will exert more pressure on ground, when a man is standing or 26. Why is the weight of an object on the Moon 1/6th its weight on Earth?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Which phase will exert more pressure on ground, when a man is standing or 26. Why is the weight of an object on the Moon 1/6th its weight on Earth?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="a wooden block floats in water with 3/4 of its volume submerged. what is its density?">
+              <div class="q-index">#7</div>
+              <div class="q-text">A wooden block floats in water with 3/4 of its volume submerged. What is its density?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('A wooden block floats in water with 3/4 of its volume submerged. What is its density?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="short answer type questions (2 - 3 marks) (pahle points socho firr likho) prashant kirad 28. (a) when a body is thrown vertically upwards, that will be its velocity as maximum height?">
+              <div class="q-index">#8</div>
+              <div class="q-text">SHORT ANSWER TYPE QUESTIONS (2 - 3 Marks) (pahle points socho firr likho) PRASHANT KIRAD 28. (A) When a body is thrown vertically upwards, that will be its velocity as maximum height?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('SHORT ANSWER TYPE QUESTIONS (2 - 3 Marks) (pahle points socho firr likho) PRASHANT KIRAD 28. (A) When a body is thrown vertically upwards, that will be its velocity as maximum height?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) what is more fundamental: mass or weight?">
+              <div class="q-index">#9</div>
+              <div class="q-text">(B) What is more fundamental: mass or weight?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(B) What is more fundamental: mass or weight?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(a) does the force of gravitation depend on nature of medium that separate the two objects?">
+              <div class="q-index">#10</div>
+              <div class="q-text">(A) Does the force of gravitation depend on nature of medium that separate the two objects?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(A) Does the force of gravitation depend on nature of medium that separate the two objects?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) when does the gravitational force of attraction become really large?">
+              <div class="q-index">#11</div>
+              <div class="q-text">(B) When does the gravitational force of attraction become really large?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(B) When does the gravitational force of attraction become really large?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="a piece of copper of mass 120 g is dipped in a measuring cylinder containing water at 30 ml mark. the water rises to 42 ml mark. find (a) volume of the copper piece. (b) the density of the copper. 31. if the volume of 50 g of a substance is 20 cm³ and the density of water is 1 g/cm³, will the substance float or sink?">
+              <div class="q-index">#12</div>
+              <div class="q-text">A piece of copper of mass 120 g is dipped in a measuring cylinder containing water at 30 mL mark. The water rises to 42 mL mark. Find (A) volume of the copper piece. (B) the density of the copper. 31. If the volume of 50 g of a substance is 20 cm³ and the density of water is 1 g/cm³, will the substance float or sink?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('A piece of copper of mass 120 g is dipped in a measuring cylinder containing water at 30 mL mark. The water rises to 42 mL mark. Find (A) volume of the copper piece. (B) the density of the copper. 31. If the volume of 50 g of a substance is 20 cm³ and the density of water is 1 g/cm³, will the substance float or sink?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="why? 32. state how the value of g changes with depth and altitude. 33. if the earth&#x27;s density is halved but its radius remains unchanged, what will be the change in acceleration due to gravity?">
+              <div class="q-index">#13</div>
+              <div class="q-text">Why? 32. State how the value of g changes with depth and altitude. 33. If the Earth&#x27;s density is halved but its radius remains unchanged, what will be the change in acceleration due to gravity?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Why? 32. State how the value of g changes with depth and altitude. 33. If the Earth&#x27;s density is halved but its radius remains unchanged, what will be the change in acceleration due to gravity?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text=". two objects also, of masses m1 and m2 having the same size are dropped simultaneously from heights h1 and h2 respectively. find out the ratio of time they would take in reaching the ground. will this ratio remain the same if: (a) one of the objects is hollow and the other one is solid and (b) both of them are hollow, size remaining the same in each case ?">
+              <div class="q-index">#14</div>
+              <div class="q-text">. Two objects Also, of masses m1 and m2 having the same size are dropped simultaneously from heights h1 and h2 respectively. Find out the ratio of time they would take in reaching the ground. Will this ratio remain the same if: (A) one of the objects is hollow and the other one is solid and (B) both of them are hollow, size remaining the same in each case ?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('. Two objects Also, of masses m1 and m2 having the same size are dropped simultaneously from heights h1 and h2 respectively. Find out the ratio of time they would take in reaching the ground. Will this ratio remain the same if: (A) one of the objects is hollow and the other one is solid and (B) both of them are hollow, size remaining the same in each case ?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="give reason. 35. . a man is standing at the top of a 60 m high tower. he throws a ball vertically upwards with a velocity of 20 m/s. after what time, will the ball pass him going downwards?">
+              <div class="q-index">#15</div>
+              <div class="q-text">give reason. 35. . A man is standing at the top of a 60 m high tower. He throws a ball vertically upwards with a velocity of 20 m/s. After what time, will the ball pass him going downwards?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('give reason. 35. . A man is standing at the top of a 60 m high tower. He throws a ball vertically upwards with a velocity of 20 m/s. After what time, will the ball pass him going downwards?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="how long after its release, will the ball reach the ground?">
+              <div class="q-index">#16</div>
+              <div class="q-text">How long after its release, will the ball reach the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('How long after its release, will the ball reach the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text=". a ball is permitted to fall from the top of a 200-metre-high tower while another ball is projected vertically upwards from the round at a speed (pahle points socho firr likho) long answer type questions (5 marks) of 50 metres per second. determine when and where the two stones will meet . 37. (a) state archimedes’ principle. (b) why does an iron nail sink in water but a ship made of iron float?">
+              <div class="q-index">#17</div>
+              <div class="q-text">. A ball is permitted to fall from the top of a 200-metre-high tower while another ball is projected vertically upwards from the round at a speed (pahle points socho firr likho) Long Answer Type Questions (5 Marks) of 50 metres per second. Determine when and where the two stones will meet . 37. (a) State Archimedes’ Principle. (b) Why does an iron nail sink in water but a ship made of iron float?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('. A ball is permitted to fall from the top of a 200-metre-high tower while another ball is projected vertically upwards from the round at a speed (pahle points socho firr likho) Long Answer Type Questions (5 Marks) of 50 metres per second. Determine when and where the two stones will meet . 37. (a) State Archimedes’ Principle. (b) Why does an iron nail sink in water but a ship made of iron float?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(c) a body weighs 500 g in air and 300 g in water. find the buoyant force acting on it. 38. (a) define density and relative density. (b) why is the relative density of mercury 13.6?">
+              <div class="q-index">#18</div>
+              <div class="q-text">(c) A body weighs 500 g in air and 300 g in water. Find the buoyant force acting on it. 38. (a) Define density and relative density. (b) Why is the relative density of mercury 13.6?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(c) A body weighs 500 g in air and 300 g in water. Find the buoyant force acting on it. 38. (a) Define density and relative density. (b) Why is the relative density of mercury 13.6?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="why does his mass remain unchanged?">
+              <div class="q-index">#19</div>
+              <div class="q-text">Why does his mass remain unchanged?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Why does his mass remain unchanged?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="define free fall and acceleration due to gravity. an object is dropped from a height of 78.4 m. (a) how long will it take to reach the ground?">
+              <div class="q-index">#20</div>
+              <div class="q-text">Define free fall and acceleration due to gravity. An object is dropped from a height of 78.4 m. (a) How long will it take to reach the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Define free fall and acceleration due to gravity. An object is dropped from a height of 78.4 m. (a) How long will it take to reach the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) with what velocity will it strike the ground?">
+              <div class="q-index">#21</div>
+              <div class="q-text">(b) With what velocity will it strike the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(b) With what velocity will it strike the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="case study/source based question (read paragraph first) prashant kirad 43. sahil was driving the car at a very high speed to reach the hospital and he tried to drift the car. but the car slides from a ledge and falls to the ground in 2 seconds due to brake failure. take acceleration due to gravity, g = 10 m/s². (a) what is the speed at which the car hits the ground?">
+              <div class="q-index">#22</div>
+              <div class="q-text">Case Study/Source Based Question (read paragraph first) PRASHANT KIRAD 43. Sahil was driving the car at a very high speed to reach the hospital and he tried to drift the car. But the car slides from a ledge and falls to the ground in 2 seconds due to brake failure. Take acceleration due to gravity, g = 10 m/s². (A) What is the speed at which the car hits the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Case Study/Source Based Question (read paragraph first) PRASHANT KIRAD 43. Sahil was driving the car at a very high speed to reach the hospital and he tried to drift the car. But the car slides from a ledge and falls to the ground in 2 seconds due to brake failure. Take acceleration due to gravity, g = 10 m/s². (A) What is the speed at which the car hits the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) what is the height of the ledge above the ground?">
+              <div class="q-index">#23</div>
+              <div class="q-text">(B) What is the height of the ledge above the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(B) What is the height of the ledge above the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(c) what is more fundamental: mass or weight?">
+              <div class="q-index">#24</div>
+              <div class="q-text">(C) What is more fundamental: mass or weight?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(C) What is more fundamental: mass or weight?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="prashant kirad (a) 1 n (b) 98 n (c) 9.8 n (d) 10 n. (b) what is the mass of an object whose weight is 98 n?">
+              <div class="q-index">#25</div>
+              <div class="q-text">PRASHANT KIRAD (a) 1 N (b) 98 N (c) 9.8 N (d) 10 N. (B) What is the mass of an object whose weight is 98 N?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('PRASHANT KIRAD (a) 1 N (b) 98 N (c) 9.8 N (d) 10 N. (B) What is the mass of an object whose weight is 98 N?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="explain 46. explain why a person feels lighter while swimming. name the force responsible for this. 47. why do objects weigh less on the moon than on earth?">
+              <div class="q-index">#26</div>
+              <div class="q-text">Explain 46. Explain why a person feels lighter while swimming. Name the force responsible for this. 47. Why do objects weigh less on the Moon than on Earth?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Explain 46. Explain why a person feels lighter while swimming. Name the force responsible for this. 47. Why do objects weigh less on the Moon than on Earth?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="a body has a mass of 2 kg. when will the mass of the body change?">
+              <div class="q-index">#27</div>
+              <div class="q-text">A body has a mass of 2 kg. When will the mass of the body change?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('A body has a mass of 2 kg. When will the mass of the body change?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="maximum?">
+              <div class="q-index">#28</div>
+              <div class="q-text">maximum?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('maximum?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="respectively. which is correct?">
+              <div class="q-index">#29</div>
+              <div class="q-text">respectively. Which is correct?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('respectively. Which is correct?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="which of the following statements is true about the gravitational force?">
+              <div class="q-index">#30</div>
+              <div class="q-text">Which of the following statements is true about the gravitational force?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Which of the following statements is true about the gravitational force?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="height. which stone would reach the ground first and why?">
+              <div class="q-index">#31</div>
+              <div class="q-text">height. Which stone would reach the ground first and why?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('height. Which stone would reach the ground first and why?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="why do astronauts feel weightless in space?">
+              <div class="q-index">#32</div>
+              <div class="q-text">Why do astronauts feel weightless in space?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Why do astronauts feel weightless in space?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="why is the weight of an object on the moon 1/6th its weight on earth?">
+              <div class="q-index">#33</div>
+              <div class="q-text">Why is the weight of an object on the Moon 1/6th its weight on Earth?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Why is the weight of an object on the Moon 1/6th its weight on Earth?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="density?">
+              <div class="q-index">#34</div>
+              <div class="q-text">density?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('density?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="maximum height?">
+              <div class="q-index">#35</div>
+              <div class="q-text">maximum height?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('maximum height?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="the two objects?">
+              <div class="q-index">#36</div>
+              <div class="q-text">the two objects?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('the two objects?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="g/cm³, will the substance float or sink? why?">
+              <div class="q-index">#37</div>
+              <div class="q-text">g/cm³, will the substance float or sink? Why?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('g/cm³, will the substance float or sink? Why?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="be the change in acceleration due to gravity?">
+              <div class="q-index">#38</div>
+              <div class="q-text">be the change in acceleration due to gravity?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('be the change in acceleration due to gravity?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) both of them are hollow, size remaining the same in each case ? give reason.">
+              <div class="q-index">#39</div>
+              <div class="q-text">(B) both of them are hollow, size remaining the same in each case ? give reason.</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(B) both of them are hollow, size remaining the same in each case ? give reason.')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="him going downwards? how long after its release, will the ball reach the">
+              <div class="q-index">#40</div>
+              <div class="q-text">him going downwards? How long after its release, will the ball reach the</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('him going downwards? How long after its release, will the ball reach the')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) why does an iron nail sink in water but a ship made of iron float?">
+              <div class="q-index">#41</div>
+              <div class="q-text">(b) Why does an iron nail sink in water but a ship made of iron float?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(b) Why does an iron nail sink in water but a ship made of iron float?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) why is the relative density of mercury 13.6?">
+              <div class="q-index">#42</div>
+              <div class="q-text">(b) Why is the relative density of mercury 13.6?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(b) Why is the relative density of mercury 13.6?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="weighs 60 n on earth, what would be his weight on the moon? why does his">
+              <div class="q-index">#43</div>
+              <div class="q-text">weighs 60 N on Earth, what would be his weight on the Moon? Why does his</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('weighs 60 N on Earth, what would be his weight on the Moon? Why does his')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="mass remain unchanged?">
+              <div class="q-index">#44</div>
+              <div class="q-text">mass remain unchanged?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('mass remain unchanged?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(a) how long will it take to reach the ground?">
+              <div class="q-index">#45</div>
+              <div class="q-text">(a) How long will it take to reach the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(a) How long will it take to reach the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(a) what is the speed at which the car hits the ground?">
+              <div class="q-index">#46</div>
+              <div class="q-text">(A) What is the speed at which the car hits the ground?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(A) What is the speed at which the car hits the ground?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="(b) what is the mass of an object whose weight is 98 n?">
+              <div class="q-index">#47</div>
+              <div class="q-text">(B) What is the mass of an object whose weight is 98 N?</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('(B) What is the mass of an object whose weight is 98 N?')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="inside the earth? explain">
+              <div class="q-index">#48</div>
+              <div class="q-text">inside the Earth? Explain</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('inside the Earth? Explain')">Copy</button>
+              </div>
+            </article>
+            
+            <article class="card" data-text="why do objects weigh less on the moon than on earth? give numerical">
+              <div class="q-index">#49</div>
+              <div class="q-text">Why do objects weigh less on the Moon than on Earth? Give numerical</div>
+              <div class="card-actions">
+                <button class="btn" onclick="copyText('Why do objects weigh less on the Moon than on Earth? Give numerical')">Copy</button>
+              </div>
+            </article>
+            
+        </section>
+        <div class="footer">Generated from Gravitation. Questions detected by heuristics may include false positives/negatives.</div>
+      </div>
+
+      <script>
+        const cards = () => Array.from(document.querySelectorAll('.card'));
+        function filterQuestions() {
+          const q = document.getElementById('search').value.toLowerCase();
+          let visible = 0;
+          cards().forEach(card => {
+            const text = card.getAttribute('data-text');
+            const show = !q || text.includes(q);
+            card.style.display = show ? '' : 'none';
+            if (show) visible++;
+          });
+          document.getElementById('count').textContent = `${visible} question${visible === 1 ? '' : 's'}`;
+        }
+        async function copyText(text) {
+          try {
+            await navigator.clipboard.writeText(text);
+          } catch (e) {
+            const ta = document.createElement('textarea');
+            ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+          }
+        }
+        function exportJSON() {
+          const data = cards().map(c => c.querySelector('.q-text').innerText);
+          const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url; a.download = 'gravitation_questions.json';
+          document.body.appendChild(a); a.click(); a.remove();
+          URL.revokeObjectURL(url);
+        }
+      </script>
+    </body>
+    </html>
+    

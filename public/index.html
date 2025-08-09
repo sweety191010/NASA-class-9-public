@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gravitation — Questions</title>
+    <meta name="description" content="All questions extracted from Gravitation.pdf" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1>Gravitation</h1>
+        <p class="subtitle">All questions extracted from the PDF</p>
+        <div class="controls">
+          <input id="searchInput" class="search" type="search" placeholder="Search questions… (e.g., 'orbit', 'escape velocity')" />
+          <div class="meta">
+            <span id="count">0</span>
+            <span class="muted">questions</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="status" class="status info" role="status" aria-live="polite"></div>
+      <div id="questions" class="questions"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>Generated from <code>Gravitation.pdf</code>. Use the extractor to update this list.</span>
+        <a class="button" href="https://github.com/" target="_blank" rel="noopener">View Source</a>
+      </div>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
